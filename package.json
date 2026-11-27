@@ -3,7 +3,7 @@
   "version": "1.3.0",
   "private": true,
   "scripts": {
-    "build": "node site/build.mjs",
-    "check": "node --check site/public/app.js && node site/build.mjs"
+    "build": "node --check site/public/app.js && node site/build.mjs",
+    "check": "npm run build"
   }
 }
