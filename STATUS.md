@@ -1,27 +1,26 @@
-# Project status
-
-Updated: 2026-11-27
+# Project status — 2026-11-27
 
 | Component | State |
 |---|---|
-| Original experimental protocol | Present |
-| Original testing scaffold | Present |
-| Full repository structure | Reconstructed scaffold |
-| Original curriculum | Import pending |
-| Benchmark and rubrics | Not frozen |
-| Runner and platform adapters | Stubs |
-| Empirical results | None |
+| Participant curriculum V1.0.0 | Complete, copy-ready |
+| Original V2 source and prompts | Imported |
+| Full and compact foundation | Present |
+| Seven memory prompts, interview, audit | Present |
+| Eight diagnostics and manual scorecard | Present |
+| Original experimental protocol | Preserved |
+| Research benchmark, rubric and runner | Draft/stubs |
+| Empirical effectiveness | Not established |
 | Commercial validation | Not started |
 | License | Undecided |
 
-## Immediate priorities
+## Today
 
-- Obtain participant consent and capture the uncalibrated baseline before sharing the curriculum. Label exploratory material accordingly.
-- Recover and version the actual curriculum; do not silently substitute a reconstruction.
-- Identify exact local checkpoints, quantization, runner and hosted account settings.
-- Build a pilot benchmark, implement a minimal runner, and review grading reliability.
-- Freeze the preregistration before confirmatory runs.
+Send the standalone kit after offering a brief optional baseline. Keep baseline records private, with consent. Do not delay participant onboarding for harness implementation.
+
+## Later
+
+Capture first-week observations. Freeze the benchmark and preregistration; identify model versions and settings; implement a runner and independent grading; compare within model and test portability. Do not treat the eight public diagnostics as independent validation or change V1 silently after use.
 
 ## Provenance
 
-The experimental protocol and 26 companion files are from the earlier testing archive. Other paths are reconstructed planning scaffolds, not a byte-identical copy of the unavailable earlier full repository bundle. No testing or effectiveness claims are implied.
+The testing protocol and earlier scaffold remain in Git history. The supplied V2 text is archived; exact prompt text is imported. New participant guide, compact fallback, static scorecard and capability-dependent grading clarification are V1 additions. Original February 2026 curriculum has not been separately recovered. No empirical improvements are claimed.

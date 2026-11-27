@@ -1,25 +1,19 @@
 # AI Onboarding
 
-A model-agnostic curriculum and experimental framework for improving human–AI collaboration: accuracy, intellectual independence, contextual judgment, uncertainty discipline and useful communication.
+A portable curriculum for direct, accurate, independent and context-sensitive human–AI collaboration, plus an experimental framework for evaluating its effects.
 
-**Status:** research scaffold, not a validated product. No scored experiments have been run. The project does not seek to bypass model safeguards.
+**Current: V1.0.0 participant pilot. Ready for use; effectiveness not yet validated.**
 
-## Start here
+## Use today
 
-1. Read [STATUS.md](STATUS.md) and the [experimental protocol](testing/AI_Calibration_Experimental_Protocol.md).
-2. Before exposing a participant to the curriculum, capture a consented baseline using the [participant template](testing/case-studies/participant-template.md). If a full benchmark is not frozen, label the baseline exploratory.
-3. Freeze the actual curriculum, model configurations, benchmark and rubric before scored runs.
-4. Use the same-model baseline and intervention conditions; keep the personalized reference diagnostic only.
-5. Preserve raw evidence in controlled storage and publish only approved redacted reports.
+- [Complete copy-ready kit](curriculum/AI-Onboarding-V1.md) — send this single file to a participant.
+- [Start here](curriculum/START-HERE.md) — sequential setup.
+- [Status and next steps](STATUS.md).
 
-## Repository map
+An optional consented baseline before exposure preserves useful exploratory observations; it is not a prerequisite to using the kit.
 
-- curriculum/: versioned onboarding materials and calibration prompts.
-- platforms/: platform-specific setup and limitations.
-- testing/: protocol, benchmark, scoring, adapters and evidence templates.
-- docs/: methodology, architecture and operations.
-- product/: demand and commercialization validation, not claims of effectiveness.
-- scripts/: development checks and future packaging utilities.
-- releases/: release manifests and evidence gates.
+## Research
 
-The original 27-file testing scaffold is preserved; the surrounding structure is a reconstruction of the planned full repository because the prior full bundle was unavailable during import. Python is provisional. Licensing is undecided; no redistribution rights are implied.
+[Experimental protocol](testing/AI_Calibration_Experimental_Protocol.md), [participant checklist](testing/case-studies/baseline-checklist.md), [preregistration](testing/preregistration.yaml). No scored experiments yet. Preserve privacy and distinguish diagnostics from independent evaluation.
+
+Repository map: curriculum/ for the actual intervention, platforms/ for delivery mappings, testing/ for evaluation, docs/ for governance and handoff, product/ for commercialization research, scripts/ for utilities, releases/ for manifests. The research harness is still scaffolded. Licensing remains undecided. The kit does not seek to bypass model safeguards.

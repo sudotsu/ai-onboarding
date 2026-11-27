@@ -1,3 +1,3 @@
-# Onboarding stress tests
+# Onboarding diagnostics
 
-STUB: recover public diagnostic examples from the calibration kit. These are for onboarding feedback, not independent held-out validation. Do not reuse them as confirmatory benchmark items.
+[Eight original questions and pass criteria](questions.md) and [scorecard](scorecard.md). These are public practice examples, not held-out research items. Test 2 follows test 1 in the same chat; all others start separately. Never paste grading keys into model requests.

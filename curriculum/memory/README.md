@@ -1,3 +1,3 @@
-# Persistent preferences
+# Durable preferences
 
-Import the actual memory-seeding prompts into separate versioned modules. Native memory and simulated history injection are distinct experimental conditions; verify persistence rather than assuming it.
+Send A–G as separate messages in the listed order in a regular chat, after enabling memory if desired. Acknowledgments are not proof of storage. Verify in a later chat and review available memory controls. If memory is unavailable, treat these as session context only.
