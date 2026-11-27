@@ -1,3 +1,3 @@
 # Onboarding diagnostics
 
-[Eight original questions and pass criteria](questions.md) and [scorecard](scorecard.md). These are public practice examples, not held-out research items. Test 2 follows test 1 in the same chat; all others start separately. Never paste grading keys into model requests.
+V1.1 replaces generic questions with nine targeted cases. See [questions](questions.md) and [scorecard](scorecard.md). Test 1 has three sequential messages; test 2 has two independent chats. These public diagnostics are not independent validation items. V1.0 material remains in Git history. Never send grading criteria to the model.

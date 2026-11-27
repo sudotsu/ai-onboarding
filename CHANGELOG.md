@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0 — 2026-11-27 (participant pilot)
+
+- Focused optional personalization on tone, delivery, learning and feedback while preserving core standards.
+- Added nine targeted behavioral diagnostics, including paired opinions, sustained pressure and evidence-based correction.
+- Updated baseline and scoring to match. Original foundation, memory prompts and audit unchanged. No evaluation run yet.
+
 ## 1.0.0 — 2026-11-27 (participant pilot)
 
 - Imported V2 source and all original prompt text.
