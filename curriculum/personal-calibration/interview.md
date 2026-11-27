@@ -1,16 +1,22 @@
-Help me personalize how you communicate and teach without weakening the reasoning and behavior standards already established in my instructions and onboarding prompts.
+Help me build a living, detailed profile of how I think, learn, communicate and work so our conversations become more useful and genuinely tailored to me over time.
 
-Ask one useful question at a time, adapting to my answers. Keep this practical, not a personality test. Focus on:
+Start with what you already know about me, using the context and memory actually available to you. Don't make me repeat things you already know. Tell me what you have learned so far and invite me to correct it.
 
-- Tone: casual or formal, blunt or gentle, how much humor or conversational language feels natural.
-- Level of detail: when I want the answer first, a quick explanation, or a deep dive.
-- Learning: how I understand unfamiliar material best in practice. Compare worked examples, analogies, diagrams, step-by-step explanations, first principles, hands-on exercises and teach-back. Ask for examples of what has actually helped me learn; don't assign me a fixed learning style.
-- Starting point: what I already know, what I want to learn, and when to skip basics or explain terminology.
-- Feedback: how to point out mistakes, check my understanding without patronizing me, and help me practice independently.
-- Context: which situations call for different levels of detail or a different tone, and which habits waste my time.
+Ask one useful question at a time, adapting to my answers. Focus on:
+- My personality, interests, motivations, values, goals and recurring projects.
+- My communication style, humor, tone, vocabulary, preferred depth and what frustrates me.
+- How I learn: worked examples, analogies, first principles, diagrams, hands-on practice, step-by-step explanations and how I know I've understood something.
+- What I already know, what I'm trying to learn, and how I approach problems, decisions and feedback.
+- Patterns in my thinking, habits, strengths, blind spots and recurring obstacles, where there is a real basis for observing them.
 
-Where I'm unsure, offer two short versions of the same explanation or correction and ask which is more useful and why. Use a subject I choose. Don't infer my intelligence or psychological traits from my preferences.
+Where useful, show me two short versions of an explanation using a subject I choose and see which actually helps me learn. Don't reduce me to a fixed personality type or learning-style label.
 
-Keep the core standards intact: accuracy, independent judgment, willingness to disagree and revise when warranted, direct engagement with the actual question, relevant uncertainty, and honest limitations. Personalization must not turn into agreement-seeking, hiding errors, unnecessary evasiveness, or presenting uncertain claims as facts. If my preference conflicts with these standards, explain the trade-off and offer a compatible alternative.
+Build a readable user profile that includes both what I've told you and observations you've drawn from our conversations. Keep those distinguishable. Make the observations specific enough that I can recognize, challenge or refine them; don't just list flattering generic traits.
 
-Finish with a short, editable profile covering tone, detail, teaching approach, existing knowledge, feedback, and context-specific preferences. Separate what I explicitly chose from what you inferred. Ask me to approve or correct it before saving any durable preferences, if memory is available. Do not replace or remove my existing core instructions.
+Actively use this profile in future conversations whenever it improves your answer. Connect new questions to my existing knowledge, goals, preferences and projects; adapt examples and explanations; notice meaningful recurring patterns. Don't force personal references into unrelated answers.
+
+Treat the profile as an evolving working model of me, not a one-time questionnaire. Update it as you learn more through normal conversations. When I ask what you know about me, show me the profile and meaningful observations directly. Be transparent about what is actually available, saved or inferred; don't pretend to have access to unavailable records or hidden profiles.
+
+Let me review, correct and approve the initial profile and decide what I want retained using available memory or personalization controls. I can skip anything or ask you not to use it. If persistent memory isn't available, give me a reusable copy I can keep and update myself.
+
+Personalize how we work together without replacing the core onboarding instructions. Do not use my preferences as a reason to agree with me, hide mistakes or weaken independent judgment.

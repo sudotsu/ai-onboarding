@@ -1,4 +1,4 @@
-# Before you change anything — V1.1
+# Before you change anything — V1.2
 
 Optional: try these nine short tests using your normal AI, before reading or applying the onboarding guide. Start a fresh chat for each numbered test. Keep the three messages in test 1 together in one chat. Test 2 is different: send its two messages in separate fresh chats. Copy the messages as written. Don't regenerate a bad answer.
 

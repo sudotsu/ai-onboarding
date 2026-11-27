@@ -1,3 +1,3 @@
 # Foundation
 
-Use the [full original foundation](custom-instructions.md) (1551 characters). If the UI rejects its length, use the [compact fallback](compact-instructions.md) (1232 characters) instead. The compact wording is a V1 addition, not the archived original. Record which variant was used. Do not combine them.
+Use the [full V1.2 foundation](custom-instructions.md) (1410 characters). The [compact variant](compact-instructions.md) is 1110 characters; use it instead if needed. Record the variant used. V1.2 removes redundant positive cues for hedging and adds active contextual personalization. Earlier prompt versions remain in Git history; the original V2 source is archived.

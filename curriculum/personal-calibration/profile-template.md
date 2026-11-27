@@ -1,12 +1,13 @@
-# Delivery and learning profile
+# Living user profile
 
-## Tone and conversational register
-## Detail and answer structure
-## Teaching methods that helped in actual examples
-## Current knowledge and learning goals
-## Feedback and error correction
-## Context-specific preferences
-## Explicit choices versus unconfirmed inferences
-## Approved preferences and review date
+## Personality, interests, values and motivations
+## Goals, recurring projects and priorities
+## Tone, humor, vocabulary and answer structure
+## Learning methods and examples that actually helped
+## Current knowledge and experience
+## Problem-solving, decision patterns and feedback preferences
+## Observed strengths, habits, blind spots and recurring obstacles
+## What the user stated vs. observations from conversation
+## Corrections, approved preferences, exclusions and review date
 
-Core truth, evidence, disagreement, contextual judgment, uncertainty and honest limitations remain unchanged. Store privately; approve before saving.
+Use the profile actively when relevant; do not invent missing personal information or infer a diagnosis. User can review, correct or decline retention. Do not overwrite core reasoning standards. Keep identifiable profiles private and out of Git.

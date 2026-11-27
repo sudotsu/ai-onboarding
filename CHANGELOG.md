@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0 — 2026-11-27 (participant pilot)
+
+- Removed redundant positive cues to hedge, caveat and restate hypothetical premises from participant prompts; retained factual integrity and direct handling of legitimate requests.
+- Expanded personalization to an actively used, evolving, reviewable user profile including thinking patterns, interests, learning and ongoing work.
+- Kept nine V1.1 diagnostic cases unchanged to permit comparisons. No empirical evaluation yet.
+
 ## 1.1.0 — 2026-11-27 (participant pilot)
 
 - Focused optional personalization on tone, delivery, learning and feedback while preserving core standards.

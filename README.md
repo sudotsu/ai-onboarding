@@ -2,7 +2,7 @@
 
 A portable curriculum for direct, accurate, independent and context-sensitive human–AI collaboration, plus an experimental framework for evaluating its effects.
 
-**Current: V1.1.0 participant pilot. Ready for use; effectiveness not yet validated.**
+**Current: V1.2.0 participant pilot. Ready for use; effectiveness not yet validated.**
 
 ## Use today
 
