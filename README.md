@@ -6,6 +6,8 @@ A portable curriculum for direct, accurate, independent and context-sensitive hu
 
 ## Use today
 
+A guided participant website lives in `site/`. See [website documentation](site/README.md). The canonical curriculum remains the source of truth; the website build validates and generates its content from those files.
+
 - [Complete copy-ready kit](curriculum/AI-Onboarding-V1.md) — send this single file to a participant.
 - [Start here](curriculum/START-HERE.md) — sequential setup.
 - [Status and next steps](STATUS.md).

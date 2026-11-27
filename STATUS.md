@@ -24,3 +24,7 @@ Capture first-week observations. Freeze the benchmark and preregistration; ident
 ## Provenance
 
 The testing protocol and earlier scaffold remain in Git history. The supplied V2 text is archived; exact prompt text is imported. New participant guide, compact fallback, static scorecard and capability-dependent grading clarification are V1 additions. Original February 2026 curriculum has not been separately recovered. V1.2 revises both foundation variants, three memory modules, and the optional interview into a living profile. V1.3 adds material limitation disclosure to the foundation, module B and audit, retains the nine prior diagnostics and adds two more. Earlier versions are preserved in Git history. No empirical improvements are claimed.
+
+## Website
+
+Dependency-free participant website added under `site/`; Vercel deployment verification pending. No backend, analytics, accounts or transcript collection. Research infrastructure unchanged.

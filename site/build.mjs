@@ -1,0 +1,18 @@
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {join,dirname} from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=join(dirname(fileURLToPath(import.meta.url)),'..');
+const read=p=>readFileSync(join(root,p),'utf8');
+const guide=read('curriculum/AI-Onboarding-V1.md');
+const manifest=read('curriculum/manifest.yaml');
+const tests=JSON.parse(read('curriculum/stress-tests/questions.json'));
+const blocks=[...guide.matchAll(/```text\n([\s\S]+?)\n```/g)].map(x=>x[1]);
+const files=['foundation/custom-instructions.md','foundation/compact-instructions.md','memory/01-epistemic-independence.md','memory/02-contextual-judgment.md','memory/03-reasoning-quality.md','memory/04-communication.md','memory/05-uncertainty.md','memory/06-philosophy.md','memory/07-execution.md','personal-calibration/interview.md'];
+for(let i=0;i<files.length;i++)if(blocks[i]!==read('curriculum/'+files[i]).trim())throw Error('Prompt mismatch: '+files[i]);
+if(JSON.stringify(blocks.slice(10,-1))!==JSON.stringify(tests.flatMap(t=>t.turns)))throw Error('Diagnostic mismatch');
+if(blocks.at(-1)!==read('curriculum/continuous-calibration/audit.md').trim())throw Error('Audit mismatch');
+const version=manifest.match(/^version: (.+)$/m)?.[1];if(!version)throw Error('Missing version');
+const data={version,foundation:blocks[0],compact:blocks[1],memory:blocks.slice(2,9),profile:blocks[9],audit:blocks.at(-1),tests};
+mkdirSync(join(root,'site/public'),{recursive:true});
+writeFileSync(join(root,'site/public/content.js'),'window.ONBOARDING = '+JSON.stringify(data,null,2)+';\n');
+console.log('Built AI Onboarding '+version+': '+tests.length+' cases; verified canonical prompt matches.');
