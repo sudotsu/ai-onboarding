@@ -1,0 +1,14 @@
+status: draft_not_frozen
+protocol_version: 0.1.0
+experiment_id: null
+curriculum_version: null
+frozen_at_utc: null
+artifact_hashes: {}
+primary_contrast: C_vs_A_within_model
+secondary_contrasts: [B_vs_A, C_vs_B]
+randomization_seed: null
+replicates: null
+minimum_useful_effect: null
+exclusion_and_retry_rules: null
+release_gates: null
+reviewers: []

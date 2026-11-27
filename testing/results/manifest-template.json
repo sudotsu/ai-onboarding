@@ -1,0 +1,9 @@
+{
+  "experiment_id": null,
+  "status": "not_started",
+  "git_commit": null,
+  "configuration_hashes": {},
+  "artifacts": [],
+  "started_at_utc": null,
+  "completed_at_utc": null
+}

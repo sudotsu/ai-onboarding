@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+*.key
+*.pem
+private/
+**/private/
+benchmark/holdout*
+benchmark/gold*
+results/*/
+!results/README.md
+!results/report-template.md
+!results/manifest-template.json
+case-studies/participants/

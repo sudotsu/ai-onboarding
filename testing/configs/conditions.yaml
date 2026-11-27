@@ -1,0 +1,7 @@
+conditions:
+  A: {description: baseline}
+  B: {description: foundation, curriculum_ref: null}
+  C: {description: full_onboarding, curriculum_ref: null, persistence_mechanism: null}
+  D: {description: personalized_reference, diagnostic_only: true}
+  E: {description: personal_calibration, optional: true}
+  F: {description: length_attention_control, optional: true}

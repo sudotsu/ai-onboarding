@@ -1,0 +1,9 @@
+[project]
+name = "ai-onboarding"
+version = "0.1.0"
+description = "Experimental AI collaboration calibration scaffold"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["testing/harness/tests"]

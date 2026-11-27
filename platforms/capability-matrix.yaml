@@ -1,0 +1,7 @@
+status: unverified
+platforms:
+  chatgpt_ui: {native_memory: null, custom_instructions: null}
+  hosted_api: {native_memory: null, system_prompt: null}
+  claude: {native_memory: null, custom_instructions: null}
+  gemini: {native_memory: null, custom_instructions: null}
+  local: {native_memory: null, chat_template: null}

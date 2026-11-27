@@ -1,0 +1,23 @@
+# Fill actual identifiers and settings before freezing.
+models:
+  - id: hosted_chatgpt
+    actual_model: null
+    adapter: manual
+    revision: null
+    tier: null
+    reasoning_effort: null
+    memory_state: null
+  - id: local_small
+    actual_model: null
+    adapter: local
+    checkpoint_hash: null
+    quantization: null
+    chat_template: null
+    context_window: null
+  - id: local_alternative
+    actual_model: null
+    adapter: local
+    checkpoint_hash: null
+    quantization: null
+    chat_template: null
+    context_window: null

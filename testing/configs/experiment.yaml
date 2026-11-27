@@ -1,0 +1,9 @@
+status: draft
+preregistration: ../preregistration.yaml
+models: models.yaml
+conditions: conditions.yaml
+benchmark: ../benchmark/
+replicates: null
+seed: null
+output_budget: null
+execution_order_file: null
