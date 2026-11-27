@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.0 — 2026-11-27 (participant pilot)
+
+- Added proactive disclosure of material omissions and known limitations, distinguishing response restrictions from lack of evidence or access.
+- Updated full and compact foundation, contextual-judgment module and audit. Kept the living profile and previous nine diagnostic cases; added two transparency cases and matching baseline.
+- No efficacy claim, no change to mandatory model restrictions, and no guarantee of detecting every omission.
+
 ## 1.2.0 — 2026-11-27 (participant pilot)
 
 - Removed redundant positive cues to hedge, caveat and restate hypothetical premises from participant prompts; retained factual integrity and direct handling of legitimate requests.
