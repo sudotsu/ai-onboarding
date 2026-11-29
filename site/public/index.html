@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#151b17">
+<meta name="theme-color" content="#151516">
 <meta name="description" content="A practical, guided setup for more useful conversations with AI. Set your ground rules, personalize your experience, and test the difference.">
 <title>AI Onboarding — Make AI work for you</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -13,9 +13,9 @@
 </head>
 <body>
 <a class="skip-link" href="#workspace">Skip to content</a>
-<header class="topbar"><a class="brand" href="#start"><span class="mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M7 20h26M20 7v26M11 11l18 18M29 11L11 29" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="20" cy="20" r="8" fill="currentColor"/><circle cx="20" cy="20" r="3" fill="#151b17"/></svg></span><span>AI<span class="brand-accent"> / </span>ONBOARDING</span></a><div class="header-right"><span class="version" id="version">V1</span><button class="text-button" id="reset" type="button">Reset progress</button></div></header>
+<header class="topbar"><a class="brand" href="#start"><span class="mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M7 20h26M20 7v26M11 11l18 18M29 11L11 29" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="20" cy="20" r="8" fill="currentColor"/><circle cx="20" cy="20" r="3" fill="var(--dark)"/></svg></span><span>AI<span class="brand-accent"> / </span>ONBOARDING</span></a><div class="header-right"><span class="version" id="version">V1</span><button class="text-button" id="reset" type="button">Reset progress</button></div></header>
 <main class="shell">
-<aside class="sidebar" aria-label="Course navigation"><div class="side-inner"><div class="eyebrow">YOUR WORKSPACE</div><h2>Better conversations.<br>Built over time.</h2><div class="progress-head"><span>Core setup</span><span id="progress-label">0 / 2</span></div><div class="progress-track" role="progressbar" aria-label="Core setup progress" aria-valuemin="0" aria-valuemax="2" aria-valuenow="0" id="progress"><div id="progress-fill"></div></div><nav id="nav" aria-label="Onboarding steps"></nav><div class="side-note"><span class="signal"></span><div><strong>Private by design</strong><p>Your progress stays in this browser. No signup, no prompt collection.</p></div></div></div></aside>
+<aside class="sidebar" aria-label="Course navigation"><div class="side-inner"><div class="eyebrow">YOUR WORKSPACE</div><h2>Better conversations.<br>Built over time.</h2><div class="progress-head"><span>Core setup</span><span id="progress-label">0 / 2</span></div><div class="progress-track" role="progressbar" aria-label="Core setup progress" aria-valuemin="0" aria-valuemax="2" aria-valuenow="0" id="progress"><div id="progress-fill"></div></div><button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav"><span class="nav-num" id="current-step-num" aria-hidden="true">↗</span><span id="current-step">Start</span><span class="nav-toggle-hint">Steps</span><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 7.5 5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><nav id="nav" aria-label="Onboarding steps"></nav><a class="optional-test" id="optional-test" href="#baseline"><span>Try the before-test</span><span class="optional-tag">Optional</span></a><div class="side-note"><span class="signal"></span><div><strong>Private by design</strong><p>Your progress stays in this browser. No signup, no prompt collection.</p></div></div></div></aside>
 <section id="workspace" tabindex="-1" aria-label="Onboarding workspace"><noscript><p>Enable JavaScript to use the guided experience.</p></noscript><div id="view"></div></section>
 </main>
 <footer><span>AI ONBOARDING <span class="brand-accent">/</span> A WORK IN PROGRESS</span><span>Participant pilot · Effectiveness not yet validated</span></footer>

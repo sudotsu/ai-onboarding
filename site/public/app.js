@@ -10,23 +10,33 @@ try{const saved=JSON.parse(localStorage.getItem(KEY)||"null");if(saved&&typeof s
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state));}catch{}};
 const safe=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const routes=[["start","Start",""],["baseline","Before you start","Optional"],["foundation","Ground rules","Core"],["memory","Preferences","Core"],["profile","Make it yours","Optional"],["test","Put it to the test","Optional"],["audit","Keep improving","Ongoing"]];
+const navigation=routes.filter(([id])=>id!=="baseline");
 const names=["Don't just agree with me","Understand what I'm actually asking","Give me the better answer first","Talk to me normally","Stop hedging for no reason","Don't dodge difficult ideas","Solve the actual problem"];
 let current="start",copyMap=new Map(),toastTimer;
 const note=s=>{el("toast").textContent=s;el("toast").classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el("toast").classList.remove("show"),2300)};
 const button=(label,action,cls="btn-dark",extra="")=>'<button type="button" class="btn '+cls+'" data-action="'+safe(action)+'" '+extra+'>'+safe(label)+'</button>';
 const next=(route,label="Continue")=>button(label+" →","go:"+route);
-const prompt=(title,text,short=false)=>{let key="p"+copyMap.size;copyMap.set(key,text);return '<div class="prompt"><div class="prompt-head"><strong>'+safe(title)+'</strong><button type="button" class="copy" data-copy="'+key+'" aria-label="Copy '+safe(title)+'">Copy</button></div><pre'+(short?' class="short"':'')+'>'+safe(text)+'</pre></div>'};
+const prompt=(title,text,short=false)=>{let key="p"+copyMap.size;copyMap.set(key,text);return '<div class="prompt"><div class="prompt-head"><strong>'+safe(title)+'</strong><button type="button" class="copy" data-copy="'+key+'" aria-label="Copy '+safe(title)+'">Copy</button></div><pre tabindex="0"'+(short?' class="short"':'')+'>'+safe(text)+'</pre></div>'};
 const head=(k,title,sub)=>'<div class="page-head"><div class="eyebrow">'+safe(k)+'</div><h1>'+safe(title)+'</h1><p>'+safe(sub)+'</p></div>';
 const actions=(back,inner)=>'<div class="actions">'+button("← Back","go:"+back,"btn-secondary")+'<div class="actions-right">'+inner+'</div></div>';
 const feature=(i,title,text)=>'<article class="feature"><span class="feature-index">'+i+' /</span><h3>'+safe(title)+'</h3><p>'+safe(text)+'</p></article>';
+function setNavOpen(open){
+ el("nav-toggle").setAttribute("aria-expanded",String(open));
+ el("nav").classList.toggle("is-open",open);
+}
 function renderNav(){
  el("version").textContent="V"+D.version;
+ const step=navigation.findIndex(r=>r[0]===current);
+ el("current-step").textContent=step<0?"Before-test (optional)":navigation[step][1];
+ el("current-step-num").textContent=step<0?"·":state.done[current]?"✓":step===0?"↗":String(step).padStart(2,"0");
+ el("optional-test").toggleAttribute("aria-current",current==="baseline");
+ if(current==="baseline")el("optional-test").setAttribute("aria-current","page");
  let count=["foundation","memory"].filter(k=>state.done[k]).length;
  el("progress-label").textContent=count+" / 2";el("progress-fill").style.width=(count*50)+"%";el("progress").setAttribute("aria-valuenow",count);
- el("nav").innerHTML=routes.map(([id,label,meta],i)=>'<button type="button" data-action="go:'+id+'" class="nav-item '+(current===id?'active ':'')+(state.done[id]?'done':'')+'" '+(current===id?'aria-current="step"':'')+'><span class="nav-num">'+(state.done[id]?'✓':i===0?'↗':String(i).padStart(2,"0"))+'</span><span>'+safe(label)+'</span><span class="nav-meta">'+safe(meta)+'</span></button>').join("");
+ el("nav").innerHTML=navigation.map(([id,label,meta],i)=>'<button type="button" data-action="go:'+id+'" class="nav-item '+(current===id?'active ':'')+(state.done[id]?'done':'')+'" '+(current===id?'aria-current="step"':'')+'><span class="nav-num">'+(state.done[id]?'✓':i===0?'↗':String(i).padStart(2,"0"))+'</span><span>'+safe(label)+'</span><span class="nav-meta">'+safe(meta)+'</span></button>').join("");
 }
 function start(){
- return '<div class="hero"><div class="eyebrow">THE PERSONAL AI SETUP / V'+safe(D.version)+'</div><h1>Make AI work<br><span>your way.</span></h1><p>Less generic noise. More useful answers. An AI that learns how you think, without simply telling you what you want to hear.</p><div class="hero-actions">'+button("Start the setup →","go:foundation","btn-primary")+button("Try the before-test first","go:baseline","btn-secondary")+'</div><div class="hero-meta"><span>15-minute core setup</span><span>No account on this site</span><span>Copy, paste, repeat</span></div></div><div class="section-head"><h2>What changes?</h2><p>A starting point for better collaboration, not a personality gimmick.</p></div><div class="feature-grid">'+feature("01","Less agreement. More judgment.","Get a stronger first answer, not automatic agreement when you're wrong.")+feature("02","Direct answers, clear limits.","Ask real questions without needless detours. Know when part of an answer is missing.")+feature("03","An AI that grows with you.","Build a living profile of your interests, skills and ways of learning. Refine it as you improve.")+'</div><p class="footer-note">Designed for ChatGPT; the text prompts can also work with other assistants that support instructions. This does not retrain models or remove their restrictions. Results are being tested.</p>';
+ return '<div class="hero"><div class="eyebrow">THE PERSONAL AI SETUP / V'+safe(D.version)+'</div><h1>Make AI work<br><span>your way.</span></h1><p>Less generic noise. More useful answers. An AI that learns how you think, without simply telling you what you want to hear.</p><div class="hero-actions">'+button("Start the setup →","go:foundation","btn-primary")+'</div><div class="hero-meta"><span>15-minute core setup</span><span>No account on this site</span><span>Copy, paste, repeat</span></div></div><div class="section-head"><h2>What changes?</h2><p>A starting point for better collaboration, not a personality gimmick.</p></div><div class="feature-grid">'+feature("01","Less agreement. More judgment.","Get a stronger first answer, not automatic agreement when you're wrong.")+feature("02","Direct answers, clear limits.","Ask real questions without needless detours. Know when part of an answer is missing.")+feature("03","An AI that grows with you.","Build a living profile of your interests, skills and ways of learning. Refine it as you improve.")+'</div><p class="footer-note">Designed for ChatGPT; the text prompts can also work with other assistants that support instructions. This does not retrain models or remove their restrictions. Results are being tested.</p>';
 }
 function foundation(){
  let compact=state.variant==="compact";
@@ -54,10 +64,11 @@ function audit(){
 function render(){
  copyMap=new Map();renderNav();const views={start,foundation,memory,profile,baseline:()=>tests(true),test:()=>tests(false),audit};el("view").innerHTML=views[current]();document.title=(routes.find(r=>r[0]===current)?.[1]||"AI Onboarding")+" · AI Onboarding";
 }
-function route(){let id=location.hash.slice(1)||"start";current=routes.some(r=>r[0]===id)?id:"start";render();window.scrollTo(0,0);el("workspace").focus({preventScroll:true});}
-function go(id){if(location.hash==="#"+id){current=id;render();window.scrollTo(0,0);el("workspace").focus({preventScroll:true})}else location.hash=id}
+function route(){setNavOpen(false);let id=location.hash.slice(1)||"start";current=routes.some(r=>r[0]===id)?id:"start";render();window.scrollTo(0,0);el("workspace").focus({preventScroll:true});}
+function go(id){setNavOpen(false);if(location.hash==="#"+id){current=id;render();window.scrollTo(0,0);el("workspace").focus({preventScroll:true})}else location.hash=id}
 function copy(text){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(text);return new Promise((resolve,reject)=>{const area=document.createElement("textarea");area.value=text;area.style.position="fixed";area.style.opacity="0";document.body.append(area);area.select();try{if(document.execCommand("copy"))resolve();else reject(new Error("Copy unavailable"));}catch(e){reject(e)}finally{area.remove()}})}
 document.addEventListener("click",async e=>{const b=e.target.closest("button");if(!b||b.disabled)return;if(b.dataset.copy){let t=copyMap.get(b.dataset.copy);if(t===undefined)return;try{await copy(t);b.textContent="Copied ✓";note("Copied. Paste it into your AI.");setTimeout(()=>{if(b.isConnected)b.textContent="Copy"},1600)}catch{note("Copy unavailable. Select the prompt text manually.")}return}
+ if(b.id==="nav-toggle"){setNavOpen(b.getAttribute("aria-expanded")!=="true");return}
  if(b.id==="reset"){if(confirm("Reset progress and scores on this device? Your AI's settings will not be changed.")){state=defaults();save();go("start");note("Progress reset.")}return}
  const [type,a,c]=(b.dataset.action||"").split(":");
  if(type==="go")go(a);
@@ -67,5 +78,8 @@ document.addEventListener("click",async e=>{const b=e.target.closest("button");i
  if(type==="complete"){state.done[a]=true;save();go(c)}
 });
 document.addEventListener("change",e=>{const d=e.target.dataset.score;if(!d)return;let [when,id]=d.split(":");if(e.target.value==="")delete state.scores[when][id];else state.scores[when][id]=Number(e.target.value);save();if(el("scorebar"))el("scorebar").innerHTML=scoreSummary("before")+scoreSummary("after")});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&el("nav-toggle").getAttribute("aria-expanded")==="true"){setNavOpen(false);el("nav-toggle").focus()}});
+const mobileNav=window.matchMedia("(max-width:640px)");
+mobileNav.addEventListener("change",e=>{const navFocused=el("nav").contains(document.activeElement);setNavOpen(false);if(e.matches&&navFocused)el("nav-toggle").focus()});
 window.addEventListener("hashchange",route);route();
 })();
